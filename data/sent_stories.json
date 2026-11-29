@@ -1,89 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "normalised_url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages",
-    "title": "Here are the top AI agents that can live in your text messages",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://www.langchain.com/blog/knowledge-factory",
-    "normalised_url": "https://www.langchain.com/blog/knowledge-factory",
-    "title": "How to build a knowledge factory for AI agents",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-    "normalised_url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance",
-    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-    "normalised_url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias",
-    "title": "A tale of two Nvidias",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-    "normalised_url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood",
-    "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-    "normalised_url": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-    "title": "Amazon is complaining about NYC Council on shipping labels, too",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-    "normalised_url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-    "title": "The UN fails to agree on rules regulating ‘killer robots’",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-    "normalised_url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-    "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1039543/fbi-usda-hacked",
-    "normalised_url": "https://www.theverge.com/tech/1039543/fbi-usda-hacked",
-    "title": "The FBI and USDA were reportedly hacked",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/report/1038463/john-roberts-linda-belcher-bobs-burgers-interview",
-    "normalised_url": "https://www.theverge.com/report/1038463/john-roberts-linda-belcher-bobs-burgers-interview",
-    "title": "John Roberts, the voice of Linda Belcher, is just happy to finish a thing",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1038762/amazon-alexa-photo-frame-black-friday-2026-deal-sale",
-    "normalised_url": "https://www.theverge.com/gadgets/1038762/amazon-alexa-photo-frame-black-friday-2026-deal-sale",
-    "title": "Amazon’s first digital photo frame is up to 50 percent off for Black Friday",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-    "normalised_url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-    "title": "Can Anthropic afford to put safety first?",
-    "send_date": "2026-11-22T11:48:08.821597+00:00",
-    "edition_date": "22 November 2026"
-  },
-  {
     "url": "https://arxiv.org/abs/2611.26976",
     "normalised_url": "https://arxiv.org/abs/2611.26976",
     "title": "MixFold: Sub-4-Bit Mixed-Precision LLM Inference via Output-Channel Grouping on Mobile NPUs",
@@ -243,5 +159,89 @@
     "title": "The new iPad Mini is getting its first major discount for Black Friday",
     "send_date": "2026-11-28T12:08:44.024081+00:00",
     "edition_date": "28 November 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "normalised_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "normalised_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "normalised_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+    "normalised_url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+    "title": "The best Cyber Monday deals you can already shop",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+    "normalised_url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+    "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+    "normalised_url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+    "title": "Almost every great Black Friday deal is still available",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+    "normalised_url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+    "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+    "normalised_url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+    "title": "A tech girlie’s Black Friday guide to fabulous nails",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+    "normalised_url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+    "title": "People are pissed about Shrek 5’s new look",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "normalised_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+    "normalised_url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+    "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+    "normalised_url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+    "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+    "send_date": "2026-11-29T12:22:11.257584+00:00",
+    "edition_date": "29 November 2026"
   }
 ]
