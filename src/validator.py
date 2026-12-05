@@ -44,6 +44,9 @@ class ConfidenceLevel(str, Enum):
 
 # ─── Story Schema ─────────────────────────────────────────────────────────────
 
+MIN_SUMMARY_LENGTH = 40
+
+
 class RankedStory(BaseModel):
     """
     One selected, summarised, and validated story for inclusion in the brief.
@@ -54,7 +57,7 @@ class RankedStory(BaseModel):
     original_url: str = Field(..., description="Original article URL, preserved unchanged")
     source_name: str = Field(..., min_length=1, max_length=100)
     published_at: Optional[str] = Field(None, description="ISO-8601 date string or None")
-    summary: str = Field(..., min_length=40, max_length=800)
+    summary: str = Field(..., min_length=MIN_SUMMARY_LENGTH, max_length=800)
     why_it_matters: str = Field(..., min_length=20, max_length=400)
     technical_takeaway: Optional[str] = Field(None, max_length=400)
     category: StoryCategory

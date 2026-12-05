@@ -30,7 +30,7 @@ from groq import Groq
 from pydantic import ValidationError
 
 from src.collector import RawArticle
-from src.validator import RankedStory, StoryCategory, ConfidenceLevel, BriefEdition
+from src.validator import MIN_SUMMARY_LENGTH, RankedStory, StoryCategory, ConfidenceLevel, BriefEdition
 
 logger = logging.getLogger(__name__)
 
@@ -154,13 +154,18 @@ def _make_fallback_story(article: RawArticle, rank: int) -> RankedStory:
     Build a minimal RankedStory from the raw article when the LLM fails.
     Marks confidence 'low' so the renderer can optionally flag it.
     """
+    headline = article.title[:120].strip()
+    summary = (article.description or "").strip()[:400].strip()
+    if len(summary) < MIN_SUMMARY_LENGTH or summary.lower() == headline.lower():
+        summary = "The feed did not provide enough detail for a reliable summary. See the original article for context."
+
     return RankedStory(
         rank=rank,
-        headline=article.title[:120],
+        headline=headline,
         original_url=article.url,
         source_name=article.source_name,
         published_at=article.published_at.isoformat() if article.published_at else None,
-        summary=article.description[:400] if article.description else "No description available.",
+        summary=summary,
         why_it_matters="See original article for context.",
         technical_takeaway=None,
         category=StoryCategory(article.category) if article.category in StoryCategory._value2member_map_ else StoryCategory.GENERAL_AI,
