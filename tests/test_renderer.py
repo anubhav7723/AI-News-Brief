@@ -90,12 +90,14 @@ class TestRenderEmail:
         edition = _make_edition(with_learn_today=False)
         html = render_email(edition, template_dir="templates")
         # The learn-box section should be absent
-        assert "What to learn or try today" not in html
+        assert "Try This Today" not in html
 
-    def test_top_stories_section_present(self):
+    def test_front_page_present(self):
         edition = _make_edition(n_stories=5)
         html = render_email(edition, template_dir="templates")
-        assert "Today&#39;s Top Stories" in html or "Today's Top Stories" in html
+        assert "Front Page" in html and "Model Watch" in html
+        assert html.count(edition.stories[0].original_url) == 1  # no duplicate lead body
+        assert "Engineering Desk" in html
 
     def test_confidence_dot_present(self):
         edition = _make_edition()

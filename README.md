@@ -1,21 +1,22 @@
 # AI Daily Brief 📰
 
-> A fully automated AI news newspaper delivered to your inbox every morning at **6:30 AM IST**.  
-> Powered by **RSS feeds + OpenAI GPT-OSS on Groq + Gmail SMTP + GitHub Actions** — completely free.
-
----
+> An illustrated AI market newspaper delivered entirely inside one email.
+> GitHub Actions is configured to schedule it at 9:00 AM IST (03:30 UTC).
 
 ## What You Get
 
-A newspaper-style HTML email with:
-- **8–12 curated AI stories** ranked and summarised by OpenAI GPT-OSS on Groq
-- **Why it matters** for each story — written for an AI/ML engineering audience
-- **Technical takeaways** — concrete experiments or tools to try
-- **Organised sections**: LLMs, Agents, Research, Open-Source, MLOps, Industry, Safety
-- **Learn Today** — one daily action item for skill-building
-- Working source links with full attribution
+- **Front Page:** the lead story with original inline editorial artwork.
+- **Model Watch:** releases, rollouts, previews, announced models and official API updates.
+- **Companies & People:** material AI product and business news, including named leaders where relevant.
+- **Engineering Desk:** useful tools and research, plus a practical experiment to try when available.
+- Full stories, launch status, source links and dates in the email body. No PDF, browser-only edition or attachment is sent.
+
+The collector checks [curated sources](config/feeds.yaml), including OpenAI News and API Changelog, Anthropic Newsroom and Claude Platform release notes, Google AI, Gemini API release notes and DeepMind, and the official Grok newsroom. Dated official sources get a 72-hour lookback, extending to at most seven days to catch up after a missed delivery; other sources keep a shorter window. The editor reserves slots for source-supported model launches before Groq ranks the remaining stories. Scheduled and manual delivery still use the existing GitHub Actions and Gmail SMTP workflow.
+
+Cover artwork is loaded as an ordinary HTTPS image from the public repository; there is no tracking or bundled file, and the entire issue remains readable if images are disabled. Forks can set the optional `NEWS_ASSET_BASE_URL` to the HTTPS URL of their own assets directory. Use `python main.py --dry-run` to preview without sending even if Groq is unavailable; in that case source excerpts replace model-written summaries.
 
 ---
+
 
 ## Quick Start
 
@@ -126,8 +127,8 @@ Check the **Artifacts** tab after the run to download and view the email HTML pr
 ### Schedule
 
 The workflow runs automatically every day at:
-- **6:30 AM IST** (01:00 UTC)
-- Cron: `0 1 * * *`
+- **9:00 AM IST** (03:30 UTC)
+- Cron: `30 3 * * *`
 
 ---
 

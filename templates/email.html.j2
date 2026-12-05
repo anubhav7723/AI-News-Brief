@@ -1,300 +1,78 @@
+{%- macro source(story) %}
+<p style="margin:11px 0 0;color:#635c52;font:12px/1.55 Arial,sans-serif">
+  <a href="{{ story.original_url }}" style="color:#7e2e25;text-decoration:underline">{{ story.source_name }}</a>
+  {%- if story.published_at %} &nbsp;·&nbsp; {{ story.published_at[:10] }}{% endif %}
+  {%- if story.primary_source %} &nbsp;·&nbsp; Official source{% endif %}
+  {%- if story.leaders %} &nbsp;·&nbsp; {{ story.leaders | join(" · ") }}{% endif %}
+  {% if story.confidence.value == "low" %}
+  <span class="confidence-dot" style="white-space:nowrap"> &nbsp;·&nbsp; Limited source detail</span>
+  {% else %}<span class="confidence-dot" style="display:none"></span>{% endif %}
+</p>
+{%- endmacro %}
+{%- macro badge(story) %}
+{% if story.release_status %}
+<span style="display:inline-block;background:#eee1cd;color:#682d21;padding:4px 7px;margin:0 0 8px;font:bold 11px/1.2 Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase">{{ story.release_status }}</span>
+{% endif %}
+{%- endmacro %}
+{%- macro analysis(story) %}
+<p style="margin:0 0 8px;color:#302a23;font:16px/1.6 Georgia,serif">{{ story.summary }}</p>
+{% if story.why_it_matters != "See original article for context." %}
+<p style="margin:0 0 7px;color:#3f382f;font:14px/1.55 Arial,sans-serif"><strong>Why it matters:</strong> {{ story.why_it_matters }}</p>
+{% endif %}
+{% if story.technical_takeaway %}
+<p style="margin:0 0 7px;color:#3f382f;font:14px/1.55 Arial,sans-serif"><strong>Technical takeaway:</strong> {{ story.technical_takeaway }}</p>
+{% endif %}
+{{ source(story) }}
+{%- endmacro %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <title>AI Daily Brief — {{ edition_date }}</title>
-  <style>
-    /* ─── Reset ─────────────────────────────────────────────────────────── */
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Georgia, 'Times New Roman', Times, serif;
-      background: #f5f5f0;
-      color: #1a1a1a;
-      line-height: 1.65;
-      font-size: 15px;
-    }
-
-    /* ─── Wrapper ────────────────────────────────────────────────────────── */
-    .wrapper {
-      max-width: 680px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid #d4d0c8;
-    }
-
-    /* ─── Masthead ───────────────────────────────────────────────────────── */
-    .masthead {
-      background: #111111;
-      color: #ffffff;
-      text-align: center;
-      padding: 28px 24px 20px;
-      border-bottom: 4px solid #e8b84b;
-    }
-    .masthead .title {
-      font-family: 'Georgia', serif;
-      font-size: 34px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: #ffffff;
-    }
-    .masthead .tagline {
-      font-size: 11px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: #aaaaaa;
-      margin-top: 6px;
-    }
-    .masthead .meta {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 12px;
-      color: #cccccc;
-      margin-top: 14px;
-      border-top: 1px solid #333333;
-      padding-top: 10px;
-    }
-
-    /* ─── Section Header ─────────────────────────────────────────────────── */
-    .section-header {
-      background: #1a1a2e;
-      color: #ffffff;
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      padding: 8px 20px;
-      margin-top: 0;
-    }
-
-    /* ─── Top Stories Banner ─────────────────────────────────────────────── */
-    .top-banner {
-      background: #fffbf0;
-      border-bottom: 3px double #d4d0c8;
-      padding: 20px 24px;
-    }
-    .top-banner .banner-label {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: #888888;
-      margin-bottom: 14px;
-    }
-    .top-story {
-      border-left: 3px solid #e8b84b;
-      padding: 8px 0 8px 14px;
-      margin-bottom: 14px;
-    }
-    .top-story:last-child { margin-bottom: 0; }
-    .top-story .rank {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 10px;
-      font-weight: 700;
-      color: #e8b84b;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-    }
-    .top-story a {
-      display: block;
-      font-size: 16px;
-      font-weight: 700;
-      color: #111111;
-      text-decoration: none;
-      line-height: 1.3;
-      margin: 3px 0;
-    }
-    .top-story a:hover { color: #1a56db; text-decoration: underline; }
-    .top-story .source-chip {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 11px;
-      color: #666666;
-    }
-
-    /* ─── Story Card ─────────────────────────────────────────────────────── */
-    .story-card {
-      padding: 18px 24px;
-      border-bottom: 1px solid #e8e4dc;
-    }
-    .story-card:last-child { border-bottom: none; }
-    .story-card .story-source {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #888888;
-      margin-bottom: 5px;
-    }
-    .story-card h3 a {
-      font-size: 17px;
-      font-weight: 700;
-      color: #111111;
-      text-decoration: none;
-      line-height: 1.3;
-    }
-    .story-card h3 a:hover { color: #1a56db; text-decoration: underline; }
-    .story-card .summary {
-      font-size: 14px;
-      color: #333333;
-      margin-top: 8px;
-      line-height: 1.6;
-    }
-    .story-card .why-matters {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 13px;
-      color: #1a56db;
-      margin-top: 8px;
-      padding: 8px 10px;
-      background: #eff6ff;
-      border-radius: 4px;
-      line-height: 1.5;
-    }
-    .story-card .why-matters::before { content: "💡 "; }
-    .story-card .takeaway {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 12px;
-      color: #065f46;
-      margin-top: 7px;
-      padding: 7px 10px;
-      background: #ecfdf5;
-      border-radius: 4px;
-      line-height: 1.5;
-    }
-    .story-card .takeaway::before { content: "🔬 Try: "; font-weight: 700; }
-    .story-card .meta-row {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 11px;
-      color: #999999;
-      margin-top: 8px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .confidence-dot {
-      display: inline-block;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-    }
-
-    /* ─── Learn Today Box ────────────────────────────────────────────────── */
-    .learn-box {
-      background: #1a1a2e;
-      color: #ffffff;
-      padding: 18px 24px;
-      margin: 0;
-    }
-    .learn-box .learn-label {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: #e8b84b;
-      margin-bottom: 8px;
-    }
-    .learn-box p {
-      font-size: 14px;
-      line-height: 1.6;
-      color: #e0e0e0;
-    }
-
-    /* ─── Footer ─────────────────────────────────────────────────────────── */
-    .footer {
-      background: #111111;
-      text-align: center;
-      padding: 16px 24px;
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 11px;
-      color: #888888;
-      line-height: 1.8;
-    }
-    .footer a { color: #aaaaaa; }
-
-    /* ─── Responsive ─────────────────────────────────────────────────────── */
-    @media (max-width: 600px) {
-      .masthead .title { font-size: 26px; }
-      .story-card, .top-banner { padding: 14px 16px; }
-      .section-header { padding: 8px 16px; }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Daily Brief | {{ edition_date }}</title>
+  <style>@media only screen and (max-width:600px){.pad{padding-left:18px!important;padding-right:18px!important}.masthead{font-size:40px!important}.lead{font-size:33px!important}.story{font-size:22px!important}}</style>
 </head>
-<body>
-<div class="wrapper">
-
-  <!-- ── MASTHEAD ─────────────────────────────────────────────────────────── -->
-  <div class="masthead">
-    <div class="title">AI Daily Brief</div>
-    <div class="tagline">Your morning intelligence on artificial intelligence</div>
-    <div class="meta">
-      {{ edition_date }} &nbsp;·&nbsp; {{ total_stories }} stories &nbsp;·&nbsp; Generated at {{ generated_at }}
-    </div>
-  </div>
-
-  <!-- ── TOP STORIES ───────────────────────────────────────────────────────── -->
-  {% if top_stories %}
-  <div class="top-banner">
-    <div class="banner-label">⭐ Today's Top Stories</div>
-    {% for story in top_stories %}
-    <div class="top-story">
-      <div class="rank">No. {{ story.rank }}</div>
-      <a href="{{ story.original_url }}" target="_blank" rel="noopener noreferrer">{{ story.headline }}</a>
-      <div class="source-chip">{{ story.source_name }}{% if story.published_at %} · {{ story.published_at[:10] }}{% endif %}</div>
-    </div>
-    {% endfor %}
-  </div>
-  {% endif %}
-
-  <!-- ── STORY SECTIONS ───────────────────────────────────────────────────── -->
-  {% for section in sections %}
-  <div class="section-header">{{ section.label }}</div>
-
-  {% for story in section.stories %}
-  <div class="story-card">
-    <div class="story-source">{{ story.source_name }}</div>
-    <h3><a href="{{ story.original_url }}" target="_blank" rel="noopener noreferrer">{{ story.headline }}</a></h3>
-    <p class="summary">{{ story.summary }}</p>
-    {% if story.why_it_matters %}
-    <div class="why-matters">{{ story.why_it_matters }}</div>
-    {% endif %}
-    {% if story.technical_takeaway %}
-    <div class="takeaway">{{ story.technical_takeaway }}</div>
-    {% endif %}
-    <div class="meta-row">
-      <span>
-        <span class="confidence-dot" style="background:{{ confidence_colors[story.confidence.value] }}"></span>
-        &nbsp;{{ story.confidence.value | capitalize }} confidence
-      </span>
-      {% if story.published_at %}
-      <span>📅 {{ story.published_at[:10] }}</span>
-      {% endif %}
-      <a href="{{ story.original_url }}" target="_blank" rel="noopener noreferrer"
-         style="color:#1a56db; text-decoration:none;">Read original →</a>
-    </div>
-  </div>
-  {% endfor %}
-  {% endfor %}
-
-  <!-- ── LEARN TODAY ───────────────────────────────────────────────────────── -->
-  {% if learn_today %}
-  <div class="learn-box">
-    <div class="learn-label">📚 What to learn or try today</div>
-    <p>{{ learn_today }}</p>
-  </div>
-  {% endif %}
-
-  <!-- ── FOOTER ────────────────────────────────────────────────────────────── -->
-  <div class="footer">
-    AI Daily Brief is generated automatically using OpenAI GPT-OSS on Groq.<br />
-    All summaries are AI-generated from public sources. Verify claims before acting.<br />
-    Stories are attributed to their original sources — links above open the originals.
-  </div>
-
-</div>
+<body style="margin:0;padding:0;background:#eae5db;color:#25211b">
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all">{{ lead.headline }} | {{ total_stories }} stories in this edition.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;background:#eae5db">
+    <tr><td align="center" style="padding:12px 0">
+      <table role="presentation" width="680" cellpadding="0" cellspacing="0" style="width:100%;max-width:680px;background:#fffaf0;border:1px solid #d4cbbb">
+        <tr><td class="pad" style="padding:19px 32px 13px">
+          <p style="margin:0 0 6px;color:#872f24;font:bold 11px/1.3 Arial,sans-serif;letter-spacing:.18em;text-align:center;text-transform:uppercase">Models · Companies · People</p>
+          <h1 class="masthead" style="margin:0;color:#25211b;font:bold 56px/1 Georgia,serif;text-align:center;letter-spacing:-.035em">AI Daily Brief</h1>
+          <p style="margin:12px 0 0;padding:9px 0;border-top:3px double #55483a;border-bottom:1px solid #b9ae9b;color:#574b3d;font:12px/1.3 Arial,sans-serif;text-align:center">{{ edition_date }} &nbsp;·&nbsp; India edition &nbsp;·&nbsp; {{ total_stories }} {% if total_stories == 1 %}story{% else %}stories{% endif %}</p>
+        </td></tr>
+        <tr><td class="pad" style="padding:14px 32px 22px">
+          <p style="margin:0 0 10px;color:#872f24;font:bold 12px/1.3 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase">01 / Front Page</p>
+          {{ badge(lead) }}
+          <h2 class="lead" style="margin:0 0 12px;color:#211d17;font:bold 42px/1.06 Georgia,serif;letter-spacing:-.025em">{{ lead.headline }}</h2>
+          <img src="{{ hero_url }}" width="614" alt="{{ hero_alt }}" style="display:block;width:100%;max-width:614px;height:auto;background:#e3d7bf;color:#40392e;border:0">
+          <p style="margin:5px 0 14px;color:#6b5f50;font:11px/1.4 Arial,sans-serif">{{ lead_desk }} · Original editorial illustration</p>
+          {{ analysis(lead) }}
+        </td></tr>
+        {% for section in sections %}
+        <tr><td class="pad" style="padding:0 32px 19px">
+          <h2 style="margin:0 0 3px;padding:9px 0;border-top:3px double #55483a;border-bottom:1px solid #b9ae9b;color:#25211b;font:bold 26px/1.15 Georgia,serif"><span style="margin-right:7px;color:#872f24;font:bold 12px Arial,sans-serif">{{ section.number }} /</span> {{ section.title }}</h2>
+          {% for story in section.stories %}
+          <div style="padding:14px 0 {% if loop.last %}2px{% else %}15px;border-bottom:1px solid #e1d7c5{% endif %}">
+            {{ badge(story) }}
+            <h3 class="story" style="margin:0 0 8px;color:#211d17;font:bold 24px/1.12 Georgia,serif">{{ story.headline }}</h3>
+            {{ analysis(story) }}
+          </div>
+          {% endfor %}
+        </td></tr>
+        {% endfor %}
+        {% if learn_today %}
+        <tr><td class="pad" style="padding:0 32px 20px">
+          <div style="padding:13px 15px;background:#eee4d2;border-left:3px solid #872f24">
+            <h2 style="margin:0 0 6px;color:#352c22;font:bold 21px Georgia,serif">Try This Today</h2>
+            <p style="margin:0;color:#302a23;font:15px/1.55 Arial,sans-serif">{{ learn_today }}</p>
+          </div>
+        </td></tr>
+        {% endif %}
+        <tr><td class="pad" style="padding:12px 32px 18px;border-top:1px solid #b9ae9b;color:#635c52;font:12px/1.5 Arial,sans-serif">End of edition · Original sources are linked beneath each story.</td></tr>
+      </table>
+    </td></tr>
+  </table>
 </body>
 </html>

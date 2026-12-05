@@ -88,7 +88,7 @@ def run(*, dry_run: bool = False, force: bool = False, log_level: str = "INFO") 
     # ── Phase 2: Collect ──────────────────────────────────────────────────────
     logger.info("Phase 2/8 — Collecting articles…")
     try:
-        raw_articles = collector.collect_articles()
+        raw_articles = collector.collect_articles(last_sent_at=history.latest_sent_at(history_records))
     except Exception as exc:
         logger.error("Collector failed: %s", exc)
         return False
@@ -104,6 +104,7 @@ def run(*, dry_run: bool = False, force: bool = False, log_level: str = "INFO") 
             articles=raw_articles,
             sent_urls=sent_urls,
             sent_titles=sent_titles,
+            sent_events=history.get_sent_events(history_records),
         )
     except Exception as exc:
         logger.error("Cleaner failed: %s", exc)
@@ -111,9 +112,7 @@ def run(*, dry_run: bool = False, force: bool = False, log_level: str = "INFO") 
 
     if not cleaned:
         logger.warning("No articles survived deduplication. Nothing new to report today.")
-        # Do NOT send an email; mark the edition as sent to prevent retry spam
-        updated_records = history.add_sent_stories(history_records, [], edition_date)
-        history.save_history(updated_records)
+        # No stories: do not send or move the last-successful-send watermark.
         return True
 
     # ── Phase 4: Rank ─────────────────────────────────────────────────────────
@@ -153,7 +152,8 @@ def run(*, dry_run: bool = False, force: bool = False, log_level: str = "INFO") 
                 fh.write(html)
             logger.info("Dry-run HTML saved to: %s", out_path)
         except OSError as exc:
-            logger.warning("Could not save dry-run HTML: %s", exc)
+            logger.error("Could not save dry-run HTML: %s", exc)
+            return False
         return True
 
     # ── Phase 7: Send ─────────────────────────────────────────────────────────

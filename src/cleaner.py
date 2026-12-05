@@ -20,6 +20,7 @@ from typing import Sequence
 from urllib.parse import urlparse, urlunparse, parse_qs, urlencode
 
 from src.collector import RawArticle
+from src.editorial import classify
 
 logger = logging.getLogger(__name__)
 
@@ -135,6 +136,7 @@ def clean_and_deduplicate(
     sent_urls: frozenset[str],
     sent_titles: list[str],
     drop_no_date: bool = True,
+    sent_events: frozenset[str] = frozenset(),
 ) -> list[RawArticle]:
     """
     Clean, deduplicate, and score a list of RawArticle objects.
@@ -151,43 +153,49 @@ def clean_and_deduplicate(
     Cleaned articles sorted by heuristic score descending.
     """
     seen_urls: set[str] = set()
-    seen_titles: list[str] = []
+    seen_titles: list[tuple[str, str | None]] = []
+    seen_events: set[str] = set()
     result: list[RawArticle] = []
 
     dropped_stats = {"no_date": 0, "dup_url": 0, "dup_title": 0, "history": 0}
 
-    for art in articles:
+    # Pick a first-party announcement before secondary coverage of the same title.
+    for art in sorted(articles, key=lambda item: (not bool(item.publisher), item.priority)):
         # 1. Drop articles with no parseable date
         if drop_no_date and art.published_at is None:
             dropped_stats["no_date"] += 1
             continue
 
-        norm_url = normalise_url(art.url)
+        norm_url = art.source_key or normalise_url(art.url)
+        event = classify(art)[2]
 
         # 2. Deduplicate by URL within current batch
-        if norm_url in seen_urls:
+        if norm_url in seen_urls or (event and event in seen_events):
             dropped_stats["dup_url"] += 1
             continue
 
         # 3. Check against sent history by URL
-        if norm_url in sent_urls:
+        if norm_url in sent_urls or (event and event in sent_events):
             dropped_stats["history"] += 1
             continue
 
         # 4. Fuzzy title dedup within current batch
-        is_dup_title = any(_titles_similar(art.title, t) for t in seen_titles)
+        is_dup_title = any(_titles_similar(art.title, title) for title, prior in seen_titles
+                           if not (event and prior and event != prior))
         if is_dup_title:
             dropped_stats["dup_title"] += 1
             continue
 
         # 5. Fuzzy title dedup against history
         is_in_history = any(_titles_similar(art.title, t) for t in sent_titles)
-        if is_in_history:
+        if is_in_history and not event:
             dropped_stats["history"] += 1
             continue
 
         seen_urls.add(norm_url)
-        seen_titles.append(art.title)
+        seen_titles.append((art.title, event))
+        if event:
+            seen_events.add(event)
         result.append(art)
 
     logger.info(

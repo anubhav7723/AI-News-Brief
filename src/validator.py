@@ -16,7 +16,7 @@ from __future__ import annotations
 
 from datetime import datetime
 from enum import Enum
-from typing import Optional
+from typing import Literal, Optional
 from urllib.parse import urlparse
 
 from pydantic import BaseModel, field_validator, model_validator, Field
@@ -62,6 +62,12 @@ class RankedStory(BaseModel):
     technical_takeaway: Optional[str] = Field(None, max_length=400)
     category: StoryCategory
     confidence: ConfidenceLevel
+    desk: Literal["models", "market", "engineering"] | None = None
+    release_status: Literal["Released", "Rolling out", "Preview", "Announced"] | None = None
+    event_key: str | None = None
+    source_key: str | None = None
+    primary_source: bool = False
+    leaders: tuple[str, ...] = ()
 
     @field_validator("headline", "summary", "why_it_matters", "technical_takeaway", mode="before")
     @classmethod

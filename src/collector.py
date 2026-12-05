@@ -16,14 +16,18 @@ from __future__ import annotations
 import logging
 import os
 import time
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone, timedelta
 from typing import Optional
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlsplit
 
 import feedparser
 import requests
 import yaml
+from bs4 import BeautifulSoup
+
+from src.editorial import relevant
+from src.sources import parse_page
 
 logger = logging.getLogger(__name__)
 
@@ -39,6 +43,8 @@ class RawArticle:
     published_at: Optional[datetime]   # None if not parseable
     description: str = ""
     priority: int = 3                  # 1=high, 3=low (from feed config)
+    publisher: str | None = None       # Set only for first-party links
+    source_key: str | None = None      # Distinguishes entries that share a changelog URL
 
 
 # ─── Config Loader ────────────────────────────────────────────────────────────
@@ -86,6 +92,12 @@ def _is_valid_url(url: str) -> bool:
 
 # ─── Feed Fetcher ─────────────────────────────────────────────────────────────
 
+def _feed_text(value: str) -> str:
+    if "<" not in value and "&" not in value:
+        return value.strip()
+    return BeautifulSoup(value, "html.parser").get_text(" ", strip=True)
+
+
 def _fetch_feed(
     feed_cfg: dict,
     max_age_hours: int,
@@ -105,54 +117,46 @@ def _fetch_feed(
     cutoff = datetime.now(timezone.utc) - timedelta(hours=max_age_hours)
 
     try:
-        # feedparser can handle redirects, ETag/Modified caching, and gzip
-        d = feedparser.parse(
-            url,
-            agent=user_agent,
-            request_headers={"Accept": "application/rss+xml, application/atom+xml, */*"},
-        )
-
-        if d.get("bozo") and not d.get("entries"):
-            logger.warning("Feed %s: malformed or empty (%s)", name, url)
+        source_format = feed_cfg.get("format", "rss")
+        accept = {
+            "rss": "application/rss+xml, application/atom+xml, */*",
+            "markdown_changelog": "text/markdown, text/plain",
+        }.get(source_format, "text/html")
+        response = requests.get(url, headers={"User-Agent": user_agent, "Accept": accept}, timeout=timeout)
+        response.raise_for_status()
+        if source_format == "rss":
+            parsed = feedparser.parse(response.content, response_headers={"content-location": response.url})
+            entries = []
+            for entry in parsed.entries:
+                title = _feed_text(entry.get("title") or "")
+                link = (entry.get("link") or entry.get("url") or "").strip()
+                value = entry.get("summary") or entry.get("description") or next(
+                    (data.get("value", "") for data in entry.get("content", []) if data.get("value")), ""
+                )
+                description = _feed_text(value)
+                entries.append((title, link, _parse_date(entry), description, None))
+        else:
+            entries = parse_page(response.content, response.url, source_format)
+        if not entries:
+            logger.warning("Source %s: no usable entries (%s); check the feed or markup", name, url)
             return []
 
-        articles: list[RawArticle] = []
-        for entry in d.entries[:max_per_feed]:
-            title = (entry.get("title") or "").strip()
-            link = (entry.get("link") or entry.get("url") or "").strip()
-
-            if not title or not link or not _is_valid_url(link):
+        articles = []
+        for title, link, published_at, description, source_key in sorted(
+            entries, key=lambda item: item[2] or datetime.min.replace(tzinfo=timezone.utc), reverse=True
+        )[:max_per_feed]:
+            if len(title) < 10 or not _is_valid_url(link) or not published_at:
                 continue
-
-            published_at = _parse_date(entry)
-
-            # Filter by age — if no date, we keep it but mark it uncertain.
-            # The cleaner will handle articles with None dates conservatively.
-            if published_at is not None and published_at < cutoff:
+            if published_at < cutoff or published_at > datetime.now(timezone.utc) + timedelta(hours=2):
                 continue
-
-            # Prefer summary over content for the description field
-            description = ""
-            for field_name in ("summary", "description", "content"):
-                val = entry.get(field_name)
-                if isinstance(val, list):
-                    val = val[0].get("value", "") if val else ""
-                if val:
-                    # Truncate to avoid sending huge text blobs to the LLM
-                    description = val[:1000]
-                    break
-
-            articles.append(RawArticle(
-                title=title,
-                url=link,
-                source_name=name,
-                category=category,
-                published_at=published_at,
-                description=description,
-                priority=priority,
-            ))
-
-        logger.info("Feed %-35s → %d articles (of %d entries)", name, len(articles), len(d.entries))
+            host = urlsplit(link).hostname or ""
+            root = urlsplit(url).hostname or ""
+            default_domain = root.removeprefix("www.")
+            domains = feed_cfg.get("official_domains", [default_domain])
+            publisher = feed_cfg.get("publisher") if any(host == d or host.endswith("." + d) for d in domains) else None
+            articles.append(RawArticle(title, link, name, category, published_at,
+                                       description[:1600], priority, publisher, source_key))
+        logger.info("Source %-30s → %d usable items (of %d)", name, len(articles), len(entries))
         return articles
 
     except Exception as exc:
@@ -162,12 +166,12 @@ def _fetch_feed(
 
 # ─── Public API ───────────────────────────────────────────────────────────────
 
-def collect_articles(config_path: str | None = None) -> list[RawArticle]:
+def collect_articles(config_path: str | None = None, *, last_sent_at: datetime | None = None) -> list[RawArticle]:
     """
     Main entry point for the collector phase.
 
-    Loads feed config, fetches all feeds concurrently (with a small delay to
-    be polite), applies exclusion keyword filtering, and returns all fresh
+    Loads feed config, fetches sources with a small delay to be polite,
+    applies editorial filters, and returns all fresh
     RawArticle objects sorted by publication date descending.
     """
     config = load_feed_config(config_path)
@@ -176,6 +180,12 @@ def collect_articles(config_path: str | None = None) -> list[RawArticle]:
     exclusion_kw = [kw.lower() for kw in config.get("exclusion_keywords", [])]
 
     max_age_hours: int = int(settings.get("max_age_hours", 36))
+    primary_window = int(settings.get("primary_lookback_hours", 72))
+    catchup_limit = int(settings.get("max_catchup_hours", 168))
+    if last_sent_at is not None:
+        missed_hours = (datetime.now(timezone.utc) - last_sent_at).total_seconds() / 3600
+        primary_window = max(primary_window, int(missed_hours) + 13)
+    primary_window = min(primary_window, catchup_limit)
     max_per_feed: int = int(settings.get("max_per_feed", 30))
     timeout: int = int(settings.get("request_timeout", 15))
     user_agent: str = settings.get(
@@ -188,7 +198,7 @@ def collect_articles(config_path: str | None = None) -> list[RawArticle]:
     for feed_cfg in feeds:
         articles = _fetch_feed(
             feed_cfg=feed_cfg,
-            max_age_hours=max_age_hours,
+            max_age_hours=primary_window if feed_cfg.get("publisher") else max_age_hours,
             max_per_feed=max_per_feed,
             timeout=timeout,
             user_agent=user_agent,
@@ -198,7 +208,7 @@ def collect_articles(config_path: str | None = None) -> list[RawArticle]:
         filtered = []
         for art in articles:
             combined = (art.title + " " + art.description).lower()
-            if any(kw in combined for kw in exclusion_kw):
+            if not relevant(art) or any(kw in combined for kw in exclusion_kw):
                 logger.debug("Excluded by keyword: %s", art.title)
             else:
                 filtered.append(art)

@@ -105,7 +105,7 @@ def get_sent_urls(records: list[dict[str, Any]]) -> frozenset[str]:
     """Return the set of normalised URLs from history records."""
     urls = set()
     for rec in records:
-        norm = rec.get("normalised_url") or normalise_url(rec.get("url", ""))
+        norm = rec.get("source_key") or rec.get("normalised_url") or normalise_url(rec.get("url", ""))
         if norm:
             urls.add(norm)
     return frozenset(urls)
@@ -114,6 +114,22 @@ def get_sent_urls(records: list[dict[str, Any]]) -> frozenset[str]:
 def get_sent_titles(records: list[dict[str, Any]]) -> list[str]:
     """Return the list of titles from history records."""
     return [rec["title"] for rec in records if rec.get("title")]
+
+
+def get_sent_events(records: list[dict[str, Any]]) -> frozenset[str]:
+    return frozenset(rec["event_key"] for rec in records if rec.get("event_key"))
+
+
+def latest_sent_at(records: list[dict[str, Any]]) -> datetime | None:
+    """Return the latest real send (not an empty run or inferred publish date)."""
+    dates = []
+    for record in records:
+        try:
+            date = datetime.fromisoformat(record["send_date"])
+        except (KeyError, ValueError, TypeError):
+            continue
+        dates.append(date if date.tzinfo else date.replace(tzinfo=timezone.utc))
+    return max(dates, default=None)
 
 
 # ─── Update Helper ────────────────────────────────────────────────────────────
@@ -135,6 +151,8 @@ def add_sent_stories(
             "url": story.original_url,
             "normalised_url": normalise_url(story.original_url),
             "title": story.headline,
+            "event_key": story.event_key,
+            "source_key": story.source_key,
             "send_date": now,
             "edition_date": edition_date,
         })

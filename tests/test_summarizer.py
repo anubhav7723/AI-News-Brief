@@ -49,7 +49,7 @@ def test_invalid_groq_json_still_renders_dry_run_without_sending(monkeypatch, tm
     monkeypatch.chdir(tmp_path)
     (tmp_path / "data").mkdir()
     monkeypatch.setattr(sys, "argv", ["main.py", "--dry-run"])
-    monkeypatch.setattr(collector, "collect_articles", lambda: [article])
+    monkeypatch.setattr(collector, "collect_articles", lambda **kwargs: [article])
     monkeypatch.setattr(ranker, "rank_articles", lambda articles: articles)
     monkeypatch.setattr(summarizer, "_get_client_and_model", lambda: (object(), "test-model"))
     monkeypatch.setattr(summarizer, "_call_with_retry", lambda **kwargs: '{"stories": [oops]}')

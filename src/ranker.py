@@ -24,9 +24,9 @@ import time
 from typing import Sequence
 
 from groq import Groq
-from pydantic import ValidationError
 
 from src.collector import RawArticle
+from src.editorial import classify
 from src.validator import RankerOutput, RankerCandidateItem
 
 logger = logging.getLogger(__name__)
@@ -63,6 +63,7 @@ Rules:
   infrastructure changes, agentic AI, RAG/embeddings, MLOps.
 - Avoid: pure opinion pieces, duplicate coverage of the same event, celebrity AI hype, \
   cryptocurrency/blockchain content, vague funding news with no technical substance.
+- For company or leadership stories, favor material product, policy, strategy or research changes.
 - If multiple articles cover the same event, select only the best one (prefer primary source).
 - You MUST return ONLY valid JSON — no markdown fences, no prose, no explanation outside JSON.
 """
@@ -95,6 +96,8 @@ def _build_candidates_payload(articles: Sequence[RawArticle]) -> str:
             "title": art.title,
             "source": art.source_name,
             "category": art.category,
+            "desk": classify(art)[0],
+            "first_party": bool(art.publisher),
             "desc": art.description[:180] if art.description else "",
         })
     return json.dumps(items, separators=(",", ":"), ensure_ascii=False)
@@ -162,50 +165,48 @@ def rank_articles(
     if not articles:
         return []
 
-    max_stories = int(os.environ.get("MAX_STORIES", "12"))
-    n_select = n_select or max_stories
+    limit = min(max(1, n_select or int(os.environ.get("MAX_STORIES", "8"))), len(articles), 12)
 
-    # Cap at what we actually have
-    n_select = min(n_select, len(articles))
+    def sort_key(a):
+        return (not bool(a.publisher), a.priority, -(a.published_at.timestamp() if a.published_at else 0))
 
-    # Send only the top 25 candidates (pre-sorted by heuristic score) to conserve tokens
-    candidates = list(articles[:25])
+    # Protect primary releases before the LLM sees a capped candidate list.
+    models = sorted((a for a in articles if classify(a)[1]), key=sort_key)
+    market = sorted((a for a in articles if classify(a)[0] == "market"), key=sort_key)
+    reserved = models[:min(4, max(1, limit - 1))]
+    if limit >= 3 and market:
+        reserved += market[:1]
+    reserved = reserved[:limit]
+    if len(reserved) == limit:
+        return reserved
 
-    logger.info("Ranking %d candidates → selecting %d via Groq", len(candidates), n_select)
+    remainder = [a for a in articles if a not in reserved]
+    # Interleave desks so a burst of research or blog posts can't fill the prompt.
+    by_desk = [[a for a in remainder if classify(a)[0] == desk]
+               for desk in ("models", "market", "engineering")]
+    candidates = [group[i] for i in range(max(map(len, by_desk), default=0))
+                  for group in by_desk if i < len(group)][:25]
+    slots = limit - len(reserved)
+    if len(candidates) <= slots:
+        return reserved + candidates
 
-    client, model = _get_client_and_model()
-    candidates_json = _build_candidates_payload(candidates)
-    user_prompt = _RANKING_USER_TEMPLATE.format(
-        n_select=n_select,
-        candidates_json=candidates_json,
-    )
-
+    logger.info("Ranking %d candidates for %d slots (%d reserved)", len(candidates), slots, len(reserved))
+    selected = []
     try:
+        client, model = _get_client_and_model()
         raw_text = _call_with_retry(
-            client=client,
-            model=model,
-            system_prompt=_RANKING_SYSTEM,
-            user_prompt=user_prompt,
+            client=client, model=model, system_prompt=_RANKING_SYSTEM,
+            user_prompt=_RANKING_USER_TEMPLATE.format(
+                n_select=slots, candidates_json=_build_candidates_payload(candidates)),
         )
-        raw_dict = _extract_json(raw_text)
-        ranked: RankerOutput = RankerOutput.model_validate(raw_dict)
-    except (ValidationError, ValueError, json.JSONDecodeError) as exc:
-        logger.error("Ranker output validation failed: %s. Using heuristic fallback.", exc)
-        return list(candidates[:n_select])
+        ranked = RankerOutput.model_validate(_extract_json(raw_text))
+        for item in sorted(ranked.selected, key=lambda x: x.relevance_score, reverse=True):
+            if 0 <= item.candidate_index < len(candidates):
+                article = candidates[item.candidate_index]
+                if article not in selected:
+                    selected.append(article)
     except Exception as exc:
-        logger.error("Ranker LLM call failed: %s. Using heuristic fallback.", exc)
-        return list(candidates[:n_select])
+        logger.warning("Ranker unavailable; using editorial order: %s", exc)
 
-    # Map selected indices back to articles, sorted by score descending
-    selected_items = sorted(ranked.selected, key=lambda x: x.relevance_score, reverse=True)
-    result: list[RawArticle] = []
-    for item in selected_items:
-        if 0 <= item.candidate_index < len(candidates):
-            art = candidates[item.candidate_index]
-            logger.debug("Selected [%.1f] %s — %s", item.relevance_score, art.source_name, art.title)
-            result.append(art)
-        else:
-            logger.warning("Ranker returned out-of-range index %d", item.candidate_index)
-
-    logger.info("Ranker selected %d stories", len(result))
-    return result
+    selected.extend(a for a in candidates if a not in selected)
+    return reserved + selected[:slots]
