@@ -1,166 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2611.26976",
-    "normalised_url": "https://arxiv.org/abs/2611.26976",
-    "title": "MixFold: Sub-4-Bit Mixed-Precision LLM Inference via Output-Channel Grouping on Mobile NPUs",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26875",
-    "normalised_url": "https://arxiv.org/abs/2611.26875",
-    "title": "How Long Will My Language Model Run? A Benchmark for Pre-Execution Runtime Prediction",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26722",
-    "normalised_url": "https://arxiv.org/abs/2611.26722",
-    "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26906",
-    "normalised_url": "https://arxiv.org/abs/2611.26906",
-    "title": "Budget-Aware Predict-and-Verify Theorem Proving with Heterogeneous LLM Solvers",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26828",
-    "normalised_url": "https://arxiv.org/abs/2611.26828",
-    "title": "Graph-XGB: A Hybrid GNN Framework for Outdoor-to-Indoor 5G Signal Reconstruction via Aerial-Only UAV RF Sensing",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26847",
-    "normalised_url": "https://arxiv.org/abs/2611.26847",
-    "title": "A Sparsity Analysis of Traffic Forecasting Architectures: How Much Missing Data is Too Much?",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.27064",
-    "normalised_url": "https://arxiv.org/abs/2611.27064",
-    "title": "Dynamic Token Merging for Efficient Vision-Language Models",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.27068",
-    "normalised_url": "https://arxiv.org/abs/2611.27068",
-    "title": "Decision Models Are General-Purpose Process Reward Models",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26711",
-    "normalised_url": "https://arxiv.org/abs/2611.26711",
-    "title": "Parasite Features: Causal Abstraction Through Spurious Pathways",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26752",
-    "normalised_url": "https://arxiv.org/abs/2611.26752",
-    "title": "Depth-Linked Residual Tokens for Multimodal Retrieval and Generation",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26805",
-    "normalised_url": "https://arxiv.org/abs/2611.26805",
-    "title": "LEAN: Library-Based Adaptation for Asynchronous, Federated Fine-Tuning",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26914",
-    "normalised_url": "https://arxiv.org/abs/2611.26914",
-    "title": "Multi-Tier Edge Triage: Optimizing Latency for Safe Clinical Agents",
-    "send_date": "2026-11-23T13:28:32.657031+00:00",
-    "edition_date": "23 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "normalised_url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-    "normalised_url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-    "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-    "normalised_url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-    "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-    "normalised_url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-    "title": "Yooka‑Laylee’s free upgrade is skipping Xbox",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-    "normalised_url": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-    "title": "Many of our favorite Blu‑ray movies are over 50 percent off for Black Friday",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "normalised_url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "title": "The absolute best Black Friday deals you can still get",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-    "normalised_url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-    "title": "We found 60‑odd Black Friday deals we love for $100 or less",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
-    "normalised_url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
-    "title": "I don’t expect superposition in transformer MLP neurons",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-    "normalised_url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-    "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-    "normalised_url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-    "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-    "normalised_url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-    "title": "The new iPad Mini is getting its first major discount for Black Friday",
-    "send_date": "2026-11-28T12:08:44.024081+00:00",
-    "edition_date": "28 November 2026"
-  },
-  {
     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "normalised_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -243,5 +82,89 @@
     "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
     "send_date": "2026-11-29T12:22:11.257584+00:00",
     "edition_date": "29 November 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "normalised_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "normalised_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+    "title": "Jensen Huang does not recall",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "normalised_url": "https://openai.com/index/expanding-ai-access-california-government",
+    "title": "Expanding AI access for California’s public servants",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "normalised_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+    "normalised_url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+    "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "normalised_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "normalised_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "normalised_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+    "normalised_url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+    "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "normalised_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "normalised_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "normalised_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "send_date": "2026-12-05T17:06:17.565174+00:00",
+    "edition_date": "5 December 2026"
   }
 ]
