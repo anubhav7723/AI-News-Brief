@@ -172,5 +172,59 @@
     "source_key": null,
     "send_date": "2026-12-07T13:59:19.226261+00:00",
     "edition_date": "7 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "normalised_url": "https://openai.com/index/millennium-expands-openai-access",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-08T14:46:01.297777+00:00",
+    "edition_date": "8 December 2026"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/changelog#:~:text=Released%20OpenAI%20Java%20SDK%205.0%20with%20improved%20extensibility%2C%20updated%20runtime%20dependencies%2C%20a%20standalone",
+    "normalised_url": "https://developers.openai.com/api/docs/changelog",
+    "title": "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs",
+    "event_key": null,
+    "source_key": "note:developers.openai.com:993e22b55d1773c3cd81",
+    "send_date": "2026-12-08T14:46:01.297777+00:00",
+    "edition_date": "8 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-08T14:46:01.297777+00:00",
+    "edition_date": "8 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "normalised_url": "https://huggingface.co/blog/ssh-post-quantum",
+    "title": "Post-quantum SSH on the Hub",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-08T14:46:01.297777+00:00",
+    "edition_date": "8 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+    "normalised_url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+    "title": "Roblox’s AI game-making tool is rolling out in the US",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-08T14:46:01.297777+00:00",
+    "edition_date": "8 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-08T14:46:01.297777+00:00",
+    "edition_date": "8 December 2026"
   }
 ]
