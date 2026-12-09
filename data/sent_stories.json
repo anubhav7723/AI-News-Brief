@@ -226,5 +226,77 @@
     "source_key": null,
     "send_date": "2026-12-08T14:46:01.297777+00:00",
     "edition_date": "8 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "normalised_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-09T17:10:41.740902+00:00",
+    "edition_date": "9 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026:~:text=We%E2%80%99ve%20added%20workload%20authorization%20grants%20in%20beta%20to%20self%2Dhosted%20Claude%20Managed%20Agents%2C%20as%20part%20of%20a",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:255205960800135610f9",
+    "send_date": "2026-12-09T17:10:41.740902+00:00",
+    "edition_date": "9 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "normalised_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-09T17:10:41.740902+00:00",
+    "edition_date": "9 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "normalised_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-09T17:10:41.740902+00:00",
+    "edition_date": "9 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026:~:text=The%20Compliance%20API%20Activity%20Feed%20now%20shows%20the%20Microsoft%20Purview%20sensitivity%20labels%20%28MIP%20labels%29%20of%20",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members u",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:c0cc3fc0a98d7b1819eb",
+    "send_date": "2026-12-09T17:10:41.740902+00:00",
+    "edition_date": "9 December 2026"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "normalised_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-09T17:10:41.740902+00:00",
+    "edition_date": "9 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "normalised_url": "https://huggingface.co/blog/allenai/specter3",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-09T17:10:41.740902+00:00",
+    "edition_date": "9 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026:~:text=You%20can%20now%20pause%20an%20agent%20in%20self%2Dhosted%20Claude%20Managed%20Agents.%20One%20request%20interrupts%20the%20agent%E2%80%99s%20",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:825beb8454391fbe43d1",
+    "send_date": "2026-12-09T17:10:41.740902+00:00",
+    "edition_date": "9 December 2026"
   }
 ]
