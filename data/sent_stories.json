@@ -298,5 +298,77 @@
     "source_key": "note:platform.claude.com:825beb8454391fbe43d1",
     "send_date": "2026-12-09T17:10:41.740902+00:00",
     "edition_date": "9 December 2026"
+  },
+  {
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "normalised_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+    "title": "DeepMind Announces Accurate, Robust Transcription for Real-World Audio",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-10T18:44:06.753091+00:00",
+    "edition_date": "11 December 2026"
+  },
+  {
+    "url": "https://aistudio.google.com/docs/changelog#12-10-2026:~:text=Gemini%20Transcribe%201%20%28gemini%2Dtranscribe%2D1%29%3A%20Released%20Gemini%20Transcribe%201%20on%20the%20Interactions%20API%20and%20",
+    "normalised_url": "https://aistudio.google.com/docs/changelog",
+    "title": "Gemini Transcribe 1 Released with Extended Audio Support and Lower Pricing",
+    "event_key": null,
+    "source_key": "note:aistudio.google.com:12818e9c7435a305581c",
+    "send_date": "2026-12-10T18:44:06.753091+00:00",
+    "edition_date": "11 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+    "title": "Google Updates SynthID Detector and Launches Verify AI API",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-10T18:44:06.753091+00:00",
+    "edition_date": "11 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+    "normalised_url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+    "title": "Why Open Models Matter, and When Should Teams Customize Them",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-10T18:44:06.753091+00:00",
+    "edition_date": "11 December 2026"
+  },
+  {
+    "url": "https://aistudio.google.com/docs/changelog#12-10-2026:~:text=Gemini%20Omni%201.1%20Flash%20deprecation%3A%20gemini%2Domni%2D1.1%2Dflash%20is%20deprecated%20and%20is%20no%20longer%20available%20to",
+    "normalised_url": "https://aistudio.google.com/docs/changelog",
+    "title": "Gemini Omni 1.1 Flash Deprecated; Switch to Gemini Omni 1.2 Flash",
+    "event_key": null,
+    "source_key": "note:aistudio.google.com:11945ae7c018fc3933a0",
+    "send_date": "2026-12-10T18:44:06.753091+00:00",
+    "edition_date": "11 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+    "title": "Google Playground Expands to 30+ Countries and 40+ Languages",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-10T18:44:06.753091+00:00",
+    "edition_date": "11 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "normalised_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "title": "Training the Next Olmo with Google Cloud TPUs",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-10T18:44:06.753091+00:00",
+    "edition_date": "11 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026:~:text=We%E2%80%99ve%20launched%20workload%20authorization%20grants%20in%20beta%20for%20Claude%20Managed%20Agents%20on%20the%20Claude%20API%2C%20as",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Claude Launches Workload Authorization Grants for Managed Agents",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:b15203e4e6d45dbfc7e6",
+    "send_date": "2026-12-10T18:44:06.753091+00:00",
+    "edition_date": "11 December 2026"
   }
 ]
