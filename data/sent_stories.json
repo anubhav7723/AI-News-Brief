@@ -370,5 +370,77 @@
     "source_key": "note:platform.claude.com:b15203e4e6d45dbfc7e6",
     "send_date": "2026-12-10T18:44:06.753091+00:00",
     "edition_date": "11 December 2026"
+  },
+  {
+    "url": "https://aistudio.google.com/docs/changelog#12-11-2026:~:text=Upcoming%20Gemini%204%20prompt%20caching%20updates%20and%20pricing%20changes%20%28effective%20January%2012%2C%202027%29%3A%20Starting%20",
+    "normalised_url": "https://aistudio.google.com/docs/changelog",
+    "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4…",
+    "event_key": "model:gemini-4:announced",
+    "source_key": "note:aistudio.google.com:59cdd5d3a855edc2e28a",
+    "send_date": "2026-12-11T19:57:44.432988+00:00",
+    "edition_date": "12 December 2026"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/changelog#:~:text=Persistent%20reasoning%20is%20now%20in%20beta%20in%20the%20Responses%20API.%20Give%20GPT%2D6.3%20Astra%20a%20goal%20and%20up%20to%2024%20hou",
+    "normalised_url": "https://developers.openai.com/api/docs/changelog",
+    "title": "Persistent reasoning is now in beta in the Responses API. Give GPT-6.3 Astra a goal and up to 24 hours per turn to use tools, check its work, and…",
+    "event_key": "model:gpt-6.3:preview",
+    "source_key": "note:developers.openai.com:38c1c1574345ec56da77",
+    "send_date": "2026-12-11T19:57:44.432988+00:00",
+    "edition_date": "12 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "normalised_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "OpenAI introduces GPT‑6.3 Astra",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-11T19:57:44.432988+00:00",
+    "edition_date": "12 December 2026"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/changelog#:~:text=GPT%2D6.3%20Astra%20is%20available%20in%20the%20Responses%20API%20and%20Chat%20Completions%20for%20complex%20coding%2C%20visual%20desi",
+    "normalised_url": "https://developers.openai.com/api/docs/changelog",
+    "title": "GPT‑6.3 Astra now available in Responses API and Chat Completions",
+    "event_key": null,
+    "source_key": "note:developers.openai.com:09e6f826a310c12b7ece",
+    "send_date": "2026-12-11T19:57:44.432988+00:00",
+    "edition_date": "12 December 2026"
+  },
+  {
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "normalised_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "title": "DeepMind releases CANOS‑PST and CANOS‑Switch to ease power grid congestion",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-11T19:57:44.432988+00:00",
+    "edition_date": "12 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "normalised_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "title": "The Open Data Behind Nemotron Models",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-11T19:57:44.432988+00:00",
+    "edition_date": "12 December 2026"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/changelog#:~:text=Use%20the%20video%20understanding%20tool%20%28%20video_read%20%29%20in%20the%20Responses%20API%20to%20let%20GPT%2D6.3%20Astra%20choose%20whi",
+    "normalised_url": "https://developers.openai.com/api/docs/changelog",
+    "title": "Use the video understanding tool ( video_read ) in the Responses API to let GPT-6.3 Astra choose which parts of a video",
+    "event_key": null,
+    "source_key": "note:developers.openai.com:7b74a144da2cbc95b2b0",
+    "send_date": "2026-12-11T19:57:44.432988+00:00",
+    "edition_date": "12 December 2026"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "normalised_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "title": "Mozilla finds 146 Firefox bugs using GPT‑6 Cyber",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-11T19:57:44.432988+00:00",
+    "edition_date": "12 December 2026"
   }
 ]
