@@ -1,89 +1,5 @@
 [
   {
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "normalised_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "normalised_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
-    "title": "Jensen Huang does not recall",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "normalised_url": "https://openai.com/index/expanding-ai-access-california-government",
-    "title": "Expanding AI access for California’s public servants",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "normalised_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-    "normalised_url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-    "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "normalised_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "normalised_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "normalised_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-    "normalised_url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-    "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "normalised_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "normalised_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "normalised_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "send_date": "2026-12-05T17:06:17.565174+00:00",
-    "edition_date": "5 December 2026"
-  },
-  {
     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "normalised_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -442,5 +358,77 @@
     "source_key": null,
     "send_date": "2026-12-11T19:57:44.432988+00:00",
     "edition_date": "12 December 2026"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "normalised_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+    "title": "Google Search Live Adds Visual Responses to Voice Conversations",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-12T18:44:44.660040+00:00",
+    "edition_date": "13 December 2026"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/changelog#:~:text=If%20your%20organization%20has%20access%20to%20text%20watermarking%2C%20you%20can%20now%20use%20an%20Admin%20API%20key%20to%20read%20and%20u",
+    "normalised_url": "https://developers.openai.com/api/docs/changelog",
+    "title": "OpenAI Adds Admin API Key Support for Text Watermarking Settings",
+    "event_key": null,
+    "source_key": "note:developers.openai.com:c9acc5fc81b94d6c4921",
+    "send_date": "2026-12-12T18:44:44.660040+00:00",
+    "edition_date": "13 December 2026"
+  },
+  {
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "normalised_url": "https://www.anthropic.com/news/risk-report-updates",
+    "title": "Anthropic Updates August 2026 Risk Report on Misalignment and AI R&D Risks",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-12T18:44:44.660040+00:00",
+    "edition_date": "13 December 2026"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/changelog#:~:text=Eligible%20customers%20can%20now%20use%20Healthcare%20model%20configurations%20for%20GPT%2D6.3%20Astra%2C%20GPT%2D6.1%20Terra%2C%20and",
+    "normalised_url": "https://developers.openai.com/api/docs/changelog",
+    "title": "OpenAI Introduces Healthcare‑Configured GPT‑6 Models in Responses API",
+    "event_key": null,
+    "source_key": "note:developers.openai.com:40ffeba4e16e32bcec2d",
+    "send_date": "2026-12-12T18:44:44.660040+00:00",
+    "edition_date": "13 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "title": "Google AI Ultra Plan Now Supported in Eligible Coding Agents",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-12T18:44:44.660040+00:00",
+    "edition_date": "13 December 2026"
+  },
+  {
+    "url": "https://aistudio.google.com/docs/changelog#12-10-2026:~:text=Gemini%20Transcribe%20Live%201%20%28gemini%2Dtranscribe%2Dlive%2D1%29%3A%20Released%20Gemini%20Transcribe%20Live%201%20on%20the%20Gemini",
+    "normalised_url": "https://aistudio.google.com/docs/changelog",
+    "title": "Gemini Transcribe Live 1 (gemini-transcribe-live-1): Released Gemini Transcribe Live 1 on the Gemini Live API as a drop-",
+    "event_key": null,
+    "source_key": "note:aistudio.google.com:62169f9db5513209e454",
+    "send_date": "2026-12-12T18:44:44.660040+00:00",
+    "edition_date": "13 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "normalised_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-12T18:44:44.660040+00:00",
+    "edition_date": "13 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-11-2026:~:text=The%20Compliance%20API%20can%20delete%20projects%20in%20the%20new%20projects%20experience%20and%20their%20files.%20Deleting%20such",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Claude Compliance API Now Supports Deleting Projects in New Projects Experience",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:4762ae275087a582aaa3",
+    "send_date": "2026-12-12T18:44:44.660040+00:00",
+    "edition_date": "13 December 2026"
   }
 ]
