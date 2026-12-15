@@ -1,59 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "normalised_url": "https://openai.com/index/millennium-expands-openai-access",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-08T14:46:01.297777+00:00",
-    "edition_date": "8 December 2026"
-  },
-  {
-    "url": "https://developers.openai.com/api/docs/changelog#:~:text=Released%20OpenAI%20Java%20SDK%205.0%20with%20improved%20extensibility%2C%20updated%20runtime%20dependencies%2C%20a%20standalone",
-    "normalised_url": "https://developers.openai.com/api/docs/changelog",
-    "title": "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs",
-    "event_key": null,
-    "source_key": "note:developers.openai.com:993e22b55d1773c3cd81",
-    "send_date": "2026-12-08T14:46:01.297777+00:00",
-    "edition_date": "8 December 2026"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "normalised_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-08T14:46:01.297777+00:00",
-    "edition_date": "8 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/ssh-post-quantum",
-    "normalised_url": "https://huggingface.co/blog/ssh-post-quantum",
-    "title": "Post-quantum SSH on the Hub",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-08T14:46:01.297777+00:00",
-    "edition_date": "8 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-    "normalised_url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-    "title": "Roblox’s AI game-making tool is rolling out in the US",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-08T14:46:01.297777+00:00",
-    "edition_date": "8 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "title": "New York Times sues SpaceX over Grok copyright infringement",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-08T14:46:01.297777+00:00",
-    "edition_date": "8 December 2026"
-  },
-  {
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
     "normalised_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
     "title": "We’re co-designing an AI research assistant for policymakers.",
@@ -412,5 +358,77 @@
     "source_key": null,
     "send_date": "2026-12-14T19:52:48.294195+00:00",
     "edition_date": "15 December 2026"
+  },
+  {
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "normalised_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-15T23:38:09.934450+00:00",
+    "edition_date": "16 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=API%20tracing%20now%20covers%20compactions%20in%20Managed%20Agents%20sessions.%20A%20compaction%E2%80%99s%20model%20and%20token%20usage%20",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:85d264ea2b6fe43a0ed9",
+    "send_date": "2026-12-15T23:38:09.934450+00:00",
+    "edition_date": "16 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "normalised_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+    "title": "A more helpful creative agent in Google Flow",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-15T23:38:09.934450+00:00",
+    "edition_date": "16 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "normalised_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-15T23:38:09.934450+00:00",
+    "edition_date": "16 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=API%20tracing%20now%20covers%20the%20advisor%20tool%20%E2%80%99s%20calls%20to%20its%20model.%20Each%20call%20has%20an%20anthropic.model_requ",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the ad",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:97e84ee6b76e7550d415",
+    "send_date": "2026-12-15T23:38:09.934450+00:00",
+    "edition_date": "16 December 2026"
+  },
+  {
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "normalised_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-15T23:38:09.934450+00:00",
+    "edition_date": "16 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "normalised_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-15T23:38:09.934450+00:00",
+    "edition_date": "16 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026:~:text=API%20tracing%20now%20covers%20the%20requests%20and%20notifications%20that%20the%20API%20sends%20to%20your%20MCP%20servers%2C%20such%20a",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:2d757795a96a78ea8fdb",
+    "send_date": "2026-12-15T23:38:09.934450+00:00",
+    "edition_date": "16 December 2026"
   }
 ]
