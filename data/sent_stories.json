@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "normalised_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-    "title": "We’re co-designing an AI research assistant for policymakers.",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-09T17:10:41.740902+00:00",
-    "edition_date": "9 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026:~:text=We%E2%80%99ve%20added%20workload%20authorization%20grants%20in%20beta%20to%20self%2Dhosted%20Claude%20Managed%20Agents%2C%20as%20part%20of%20a",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:255205960800135610f9",
-    "send_date": "2026-12-09T17:10:41.740902+00:00",
-    "edition_date": "9 December 2026"
-  },
-  {
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "normalised_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-09T17:10:41.740902+00:00",
-    "edition_date": "9 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "normalised_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-09T17:10:41.740902+00:00",
-    "edition_date": "9 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026:~:text=The%20Compliance%20API%20Activity%20Feed%20now%20shows%20the%20Microsoft%20Purview%20sensitivity%20labels%20%28MIP%20labels%29%20of%20",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members u",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:c0cc3fc0a98d7b1819eb",
-    "send_date": "2026-12-09T17:10:41.740902+00:00",
-    "edition_date": "9 December 2026"
-  },
-  {
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "normalised_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-09T17:10:41.740902+00:00",
-    "edition_date": "9 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "normalised_url": "https://huggingface.co/blog/allenai/specter3",
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-09T17:10:41.740902+00:00",
-    "edition_date": "9 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026:~:text=You%20can%20now%20pause%20an%20agent%20in%20self%2Dhosted%20Claude%20Managed%20Agents.%20One%20request%20interrupts%20the%20agent%E2%80%99s%20",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:825beb8454391fbe43d1",
-    "send_date": "2026-12-09T17:10:41.740902+00:00",
-    "edition_date": "9 December 2026"
-  },
-  {
     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
     "normalised_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
     "title": "DeepMind Announces Accurate, Robust Transcription for Real-World Audio",
@@ -430,5 +358,77 @@
     "source_key": "note:platform.claude.com:2d757795a96a78ea8fdb",
     "send_date": "2026-12-15T23:38:09.934450+00:00",
     "edition_date": "16 December 2026"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "normalised_url": "https://openai.com/business/customer-stories/perfectted",
+    "title": "PerfectTed Uses OpenAI API to Scale Global Matcha Brand",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-17T10:17:57.268896+00:00",
+    "edition_date": "17 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=We%E2%80%99ve%20launched%20the%20Rust%20SDK%20in%20public%20beta.%20You%20can%20call%20the%20Claude%20API%20from%20Rust%20with%20typed%20request",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Claude Releases Rust SDK Public Beta for API Integration",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:ef62ed8d48377be8d5a1",
+    "send_date": "2026-12-17T10:17:57.268896+00:00",
+    "edition_date": "17 December 2026"
+  },
+  {
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "normalised_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "title": "DeepMind Announces Gemini Live 1 and Gemini Live Duplex 1",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-17T10:17:57.268896+00:00",
+    "edition_date": "17 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "normalised_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "title": "Hugging Face Publishes Memo Series on Security Practices",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-17T10:17:57.268896+00:00",
+    "edition_date": "17 December 2026"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/changelog#:~:text=The%20self%2Dserve%20fine%2Dtuning%20API%20shut%20down.%20You%20can%20no%20longer%20create%20jobs%20or%20retrieve%20job%20history.%20Use",
+    "normalised_url": "https://developers.openai.com/api/docs/changelog",
+    "title": "OpenAI Shuts Down Self‑Serve Fine‑Tuning API",
+    "event_key": null,
+    "source_key": "note:developers.openai.com:403affeea43c3534f38f",
+    "send_date": "2026-12-17T10:17:57.268896+00:00",
+    "edition_date": "17 December 2026"
+  },
+  {
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "normalised_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "title": "DeepMind Introduces Gemini Titanium for Cyber Defense",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-17T10:17:57.268896+00:00",
+    "edition_date": "17 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "normalised_url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "title": "Hugging Face Releases Tokenizers v1.0.0: Faster and Correct",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-17T10:17:57.268896+00:00",
+    "edition_date": "17 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=We%E2%80%99ve%20launched%20support%20for%20signing%20in%20with%20Claude%20in%20beta.%20Your%20users%20can%20sign%20up%20or%20sign%20in%20with%20th",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Claude Platform Adds Beta Support for Signing in with Claude Accounts",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:127e28284af41a7bf2d9",
+    "send_date": "2026-12-17T10:17:57.268896+00:00",
+    "edition_date": "17 December 2026"
   }
 ]
