@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "normalised_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-    "title": "DeepMind Announces Accurate, Robust Transcription for Real-World Audio",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-10T18:44:06.753091+00:00",
-    "edition_date": "11 December 2026"
-  },
-  {
-    "url": "https://aistudio.google.com/docs/changelog#12-10-2026:~:text=Gemini%20Transcribe%201%20%28gemini%2Dtranscribe%2D1%29%3A%20Released%20Gemini%20Transcribe%201%20on%20the%20Interactions%20API%20and%20",
-    "normalised_url": "https://aistudio.google.com/docs/changelog",
-    "title": "Gemini Transcribe 1 Released with Extended Audio Support and Lower Pricing",
-    "event_key": null,
-    "source_key": "note:aistudio.google.com:12818e9c7435a305581c",
-    "send_date": "2026-12-10T18:44:06.753091+00:00",
-    "edition_date": "11 December 2026"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-    "title": "Google Updates SynthID Detector and Launches Verify AI API",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-10T18:44:06.753091+00:00",
-    "edition_date": "11 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-    "normalised_url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-    "title": "Why Open Models Matter, and When Should Teams Customize Them",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-10T18:44:06.753091+00:00",
-    "edition_date": "11 December 2026"
-  },
-  {
-    "url": "https://aistudio.google.com/docs/changelog#12-10-2026:~:text=Gemini%20Omni%201.1%20Flash%20deprecation%3A%20gemini%2Domni%2D1.1%2Dflash%20is%20deprecated%20and%20is%20no%20longer%20available%20to",
-    "normalised_url": "https://aistudio.google.com/docs/changelog",
-    "title": "Gemini Omni 1.1 Flash Deprecated; Switch to Gemini Omni 1.2 Flash",
-    "event_key": null,
-    "source_key": "note:aistudio.google.com:11945ae7c018fc3933a0",
-    "send_date": "2026-12-10T18:44:06.753091+00:00",
-    "edition_date": "11 December 2026"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
-    "title": "Google Playground Expands to 30+ Countries and 40+ Languages",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-10T18:44:06.753091+00:00",
-    "edition_date": "11 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "normalised_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "title": "Training the Next Olmo with Google Cloud TPUs",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-10T18:44:06.753091+00:00",
-    "edition_date": "11 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026:~:text=We%E2%80%99ve%20launched%20workload%20authorization%20grants%20in%20beta%20for%20Claude%20Managed%20Agents%20on%20the%20Claude%20API%2C%20as",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "Claude Launches Workload Authorization Grants for Managed Agents",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:b15203e4e6d45dbfc7e6",
-    "send_date": "2026-12-10T18:44:06.753091+00:00",
-    "edition_date": "11 December 2026"
-  },
-  {
     "url": "https://aistudio.google.com/docs/changelog#12-11-2026:~:text=Upcoming%20Gemini%204%20prompt%20caching%20updates%20and%20pricing%20changes%20%28effective%20January%2012%2C%202027%29%3A%20Starting%20",
     "normalised_url": "https://aistudio.google.com/docs/changelog",
     "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4…",
@@ -430,5 +358,77 @@
     "source_key": "note:platform.claude.com:127e28284af41a7bf2d9",
     "send_date": "2026-12-17T10:17:57.268896+00:00",
     "edition_date": "17 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-18T09:56:47.947657+00:00",
+    "edition_date": "18 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026:~:text=Approved%20companies%20can%20now%20offer%20Enterprise%20Frontier%20Safeguards%20%28EFS%29%20to%20their%20own%20eligible%20customer",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is i",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:8e20e27278eafdf5a80d",
+    "send_date": "2026-12-18T09:56:47.947657+00:00",
+    "edition_date": "18 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/global-post-election-report",
+    "normalised_url": "https://openai.com/index/global-post-election-report",
+    "title": "Global post-election report",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-18T09:56:47.947657+00:00",
+    "edition_date": "18 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "normalised_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-18T09:56:47.947657+00:00",
+    "edition_date": "18 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=OpenTelemetry%20export%20is%20out%20of%20beta%2C%20and%20the%20telemetry%20destinations%20API%20no%20longer%20requires%20the%20telem",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-20",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:3c8279200c155a46f8ca",
+    "send_date": "2026-12-18T09:56:47.947657+00:00",
+    "edition_date": "18 December 2026"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "normalised_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-18T09:56:47.947657+00:00",
+    "edition_date": "18 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "normalised_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-18T09:56:47.947657+00:00",
+    "edition_date": "18 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=In%20the%20Compliance%20API%20Activity%20Feed%2C%20platform_telemetry_destination_created%20and%20platform_telemetry_d",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated a",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:81b1c14f53622a1b2fa5",
+    "send_date": "2026-12-18T09:56:47.947657+00:00",
+    "edition_date": "18 December 2026"
   }
 ]
