@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://aistudio.google.com/docs/changelog#12-11-2026:~:text=Upcoming%20Gemini%204%20prompt%20caching%20updates%20and%20pricing%20changes%20%28effective%20January%2012%2C%202027%29%3A%20Starting%20",
-    "normalised_url": "https://aistudio.google.com/docs/changelog",
-    "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4…",
-    "event_key": "model:gemini-4:announced",
-    "source_key": "note:aistudio.google.com:59cdd5d3a855edc2e28a",
-    "send_date": "2026-12-11T19:57:44.432988+00:00",
-    "edition_date": "12 December 2026"
-  },
-  {
-    "url": "https://developers.openai.com/api/docs/changelog#:~:text=Persistent%20reasoning%20is%20now%20in%20beta%20in%20the%20Responses%20API.%20Give%20GPT%2D6.3%20Astra%20a%20goal%20and%20up%20to%2024%20hou",
-    "normalised_url": "https://developers.openai.com/api/docs/changelog",
-    "title": "Persistent reasoning is now in beta in the Responses API. Give GPT-6.3 Astra a goal and up to 24 hours per turn to use tools, check its work, and…",
-    "event_key": "model:gpt-6.3:preview",
-    "source_key": "note:developers.openai.com:38c1c1574345ec56da77",
-    "send_date": "2026-12-11T19:57:44.432988+00:00",
-    "edition_date": "12 December 2026"
-  },
-  {
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "normalised_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "title": "OpenAI introduces GPT‑6.3 Astra",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-11T19:57:44.432988+00:00",
-    "edition_date": "12 December 2026"
-  },
-  {
-    "url": "https://developers.openai.com/api/docs/changelog#:~:text=GPT%2D6.3%20Astra%20is%20available%20in%20the%20Responses%20API%20and%20Chat%20Completions%20for%20complex%20coding%2C%20visual%20desi",
-    "normalised_url": "https://developers.openai.com/api/docs/changelog",
-    "title": "GPT‑6.3 Astra now available in Responses API and Chat Completions",
-    "event_key": null,
-    "source_key": "note:developers.openai.com:09e6f826a310c12b7ece",
-    "send_date": "2026-12-11T19:57:44.432988+00:00",
-    "edition_date": "12 December 2026"
-  },
-  {
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "normalised_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-    "title": "DeepMind releases CANOS‑PST and CANOS‑Switch to ease power grid congestion",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-11T19:57:44.432988+00:00",
-    "edition_date": "12 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "normalised_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "title": "The Open Data Behind Nemotron Models",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-11T19:57:44.432988+00:00",
-    "edition_date": "12 December 2026"
-  },
-  {
-    "url": "https://developers.openai.com/api/docs/changelog#:~:text=Use%20the%20video%20understanding%20tool%20%28%20video_read%20%29%20in%20the%20Responses%20API%20to%20let%20GPT%2D6.3%20Astra%20choose%20whi",
-    "normalised_url": "https://developers.openai.com/api/docs/changelog",
-    "title": "Use the video understanding tool ( video_read ) in the Responses API to let GPT-6.3 Astra choose which parts of a video",
-    "event_key": null,
-    "source_key": "note:developers.openai.com:7b74a144da2cbc95b2b0",
-    "send_date": "2026-12-11T19:57:44.432988+00:00",
-    "edition_date": "12 December 2026"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "normalised_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "title": "Mozilla finds 146 Firefox bugs using GPT‑6 Cyber",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-11T19:57:44.432988+00:00",
-    "edition_date": "12 December 2026"
-  },
-  {
     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
     "normalised_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
     "title": "Google Search Live Adds Visual Responses to Voice Conversations",
@@ -430,5 +358,77 @@
     "source_key": "note:platform.claude.com:81b1c14f53622a1b2fa5",
     "send_date": "2026-12-18T09:56:47.947657+00:00",
     "edition_date": "18 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "title": "Google AI releases 2026 year‑in‑review post highlighting research breakthroughs",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-19T09:32:00.869194+00:00",
+    "edition_date": "19 December 2026"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/changelog#:~:text=GPT%2DLive%2D1.2%20accepts%20live%20video%20input%20during%20a%20voice%20conversation.%20Set%20session.model%20to%20gpt%2Dlive%2D1.2",
+    "normalised_url": "https://developers.openai.com/api/docs/changelog",
+    "title": "OpenAI releases GPT‑Live‑1.2 with live video input during voice conversations",
+    "event_key": null,
+    "source_key": "note:developers.openai.com:3eda1b31252ed0d6eb30",
+    "send_date": "2026-12-19T09:32:00.869194+00:00",
+    "edition_date": "19 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "normalised_url": "https://openai.com/index/human-oversight-of-ai-research",
+    "title": "OpenAI introduces metric for human oversight in agent‑mediated AI research",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-19T09:32:00.869194+00:00",
+    "edition_date": "19 December 2026"
+  },
+  {
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "normalised_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "title": "Qwen4 harness adapters: single LoRA adapter for efficient agentic coding",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-19T09:32:00.869194+00:00",
+    "edition_date": "19 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026:~:text=We%E2%80%99ve%20launched%20images%20from%20MCP%20tools%20in%20beta%20for%20the%20MCP%20connector.%20With%20the%20mcp%2Dclient%2D2026%2D11%2D21%20b",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude r",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:a3c8ba00ccd602b9ec8b",
+    "send_date": "2026-12-19T09:32:00.869194+00:00",
+    "edition_date": "19 December 2026"
+  },
+  {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "normalised_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "Anthropic expands safeguards on AI research, blocks pretraining for next Opus model",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-19T09:32:00.869194+00:00",
+    "edition_date": "19 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026:~:text=The%20TLS%20certificates%20for%20the%20Claude%20API%2C%20Claude%20Console%2C%20and%20claude.ai%20are%20changing%20to%20P%2D384%20keys.%20M",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:eb219427698d1eb6822e",
+    "send_date": "2026-12-19T09:32:00.869194+00:00",
+    "edition_date": "19 December 2026"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "normalised_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "Abundance Wealth Counselors uses OpenAI models to automate paperwork and build custom tools",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-19T09:32:00.869194+00:00",
+    "edition_date": "19 December 2026"
   }
 ]
