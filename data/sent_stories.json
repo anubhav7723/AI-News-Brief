@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "normalised_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-    "title": "Google Search Live Adds Visual Responses to Voice Conversations",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-12T18:44:44.660040+00:00",
-    "edition_date": "13 December 2026"
-  },
-  {
-    "url": "https://developers.openai.com/api/docs/changelog#:~:text=If%20your%20organization%20has%20access%20to%20text%20watermarking%2C%20you%20can%20now%20use%20an%20Admin%20API%20key%20to%20read%20and%20u",
-    "normalised_url": "https://developers.openai.com/api/docs/changelog",
-    "title": "OpenAI Adds Admin API Key Support for Text Watermarking Settings",
-    "event_key": null,
-    "source_key": "note:developers.openai.com:c9acc5fc81b94d6c4921",
-    "send_date": "2026-12-12T18:44:44.660040+00:00",
-    "edition_date": "13 December 2026"
-  },
-  {
-    "url": "https://www.anthropic.com/news/risk-report-updates",
-    "normalised_url": "https://www.anthropic.com/news/risk-report-updates",
-    "title": "Anthropic Updates August 2026 Risk Report on Misalignment and AI R&D Risks",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-12T18:44:44.660040+00:00",
-    "edition_date": "13 December 2026"
-  },
-  {
-    "url": "https://developers.openai.com/api/docs/changelog#:~:text=Eligible%20customers%20can%20now%20use%20Healthcare%20model%20configurations%20for%20GPT%2D6.3%20Astra%2C%20GPT%2D6.1%20Terra%2C%20and",
-    "normalised_url": "https://developers.openai.com/api/docs/changelog",
-    "title": "OpenAI Introduces Healthcare‑Configured GPT‑6 Models in Responses API",
-    "event_key": null,
-    "source_key": "note:developers.openai.com:40ffeba4e16e32bcec2d",
-    "send_date": "2026-12-12T18:44:44.660040+00:00",
-    "edition_date": "13 December 2026"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "normalised_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-    "title": "Google AI Ultra Plan Now Supported in Eligible Coding Agents",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-12T18:44:44.660040+00:00",
-    "edition_date": "13 December 2026"
-  },
-  {
-    "url": "https://aistudio.google.com/docs/changelog#12-10-2026:~:text=Gemini%20Transcribe%20Live%201%20%28gemini%2Dtranscribe%2Dlive%2D1%29%3A%20Released%20Gemini%20Transcribe%20Live%201%20on%20the%20Gemini",
-    "normalised_url": "https://aistudio.google.com/docs/changelog",
-    "title": "Gemini Transcribe Live 1 (gemini-transcribe-live-1): Released Gemini Transcribe Live 1 on the Gemini Live API as a drop-",
-    "event_key": null,
-    "source_key": "note:aistudio.google.com:62169f9db5513209e454",
-    "send_date": "2026-12-12T18:44:44.660040+00:00",
-    "edition_date": "13 December 2026"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-    "normalised_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-    "title": "Our work with the Farm Bureau to support U.S. farmers",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-12T18:44:44.660040+00:00",
-    "edition_date": "13 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-11-2026:~:text=The%20Compliance%20API%20can%20delete%20projects%20in%20the%20new%20projects%20experience%20and%20their%20files.%20Deleting%20such",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "Claude Compliance API Now Supports Deleting Projects in New Projects Experience",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:4762ae275087a582aaa3",
-    "send_date": "2026-12-12T18:44:44.660040+00:00",
-    "edition_date": "13 December 2026"
-  },
-  {
     "url": "https://openai.com/index/norad-tracks-santa-2026",
     "normalised_url": "https://openai.com/index/norad-tracks-santa-2026",
     "title": "OpenAI and NORAD launch holiday activities in NORAD Tracks Santa",
@@ -430,5 +358,77 @@
     "source_key": null,
     "send_date": "2026-12-19T09:32:00.869194+00:00",
     "edition_date": "19 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "normalised_url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-20T09:39:55.749890+00:00",
+    "edition_date": "20 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026:~:text=Git%2Dsynced%20updates%20to%20organization%2Downed%20plugins%20can%20now%20wait%20for%20their%20content%20scan%20while%20members%20k",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Git‑synced updates to organization‑owned plugins can now wait for their content scan while members keep the version they have",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:dc19030f47a0499f76c6",
+    "send_date": "2026-12-20T09:39:55.749890+00:00",
+    "edition_date": "20 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "normalised_url": "https://openai.com/index/faster-inference-with-etched",
+    "title": "From better models to faster inference with Etched",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-20T09:39:55.749890+00:00",
+    "edition_date": "20 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "normalised_url": "https://openai.com/index/market-beyond-your-means",
+    "title": "Market beyond your means",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-20T09:39:55.749890+00:00",
+    "edition_date": "20 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "normalised_url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "Introducing GPT‑Live‑1.2 with full‑duplex video",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-20T09:39:55.749890+00:00",
+    "edition_date": "20 December 2026"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "normalised_url": "https://openai.com/business/customer-stories/qodo",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-20T09:39:55.749890+00:00",
+    "edition_date": "20 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+    "title": "What artists taught us about creative tools in 2026",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-20T09:39:55.749890+00:00",
+    "edition_date": "20 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "normalised_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "title": "The year AI got better, and the backlash got worse",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-20T09:39:55.749890+00:00",
+    "edition_date": "20 December 2026"
   }
 ]
