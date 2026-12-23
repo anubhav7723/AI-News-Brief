@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "normalised_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-15T23:38:09.934450+00:00",
-    "edition_date": "16 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=API%20tracing%20now%20covers%20compactions%20in%20Managed%20Agents%20sessions.%20A%20compaction%E2%80%99s%20model%20and%20token%20usage%20",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:85d264ea2b6fe43a0ed9",
-    "send_date": "2026-12-15T23:38:09.934450+00:00",
-    "edition_date": "16 December 2026"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "normalised_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-    "title": "A more helpful creative agent in Google Flow",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-15T23:38:09.934450+00:00",
-    "edition_date": "16 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "normalised_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-15T23:38:09.934450+00:00",
-    "edition_date": "16 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=API%20tracing%20now%20covers%20the%20advisor%20tool%20%E2%80%99s%20calls%20to%20its%20model.%20Each%20call%20has%20an%20anthropic.model_requ",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the ad",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:97e84ee6b76e7550d415",
-    "send_date": "2026-12-15T23:38:09.934450+00:00",
-    "edition_date": "16 December 2026"
-  },
-  {
-    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "normalised_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-15T23:38:09.934450+00:00",
-    "edition_date": "16 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "normalised_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-15T23:38:09.934450+00:00",
-    "edition_date": "16 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026:~:text=API%20tracing%20now%20covers%20the%20requests%20and%20notifications%20that%20the%20API%20sends%20to%20your%20MCP%20servers%2C%20such%20a",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:2d757795a96a78ea8fdb",
-    "send_date": "2026-12-15T23:38:09.934450+00:00",
-    "edition_date": "16 December 2026"
-  },
-  {
     "url": "https://openai.com/business/customer-stories/perfectted",
     "normalised_url": "https://openai.com/business/customer-stories/perfectted",
     "title": "PerfectTed Uses OpenAI API to Scale Global Matcha Brand",
@@ -448,5 +376,77 @@
     "source_key": "note:platform.claude.com:a521fdd6e5d38325e920",
     "send_date": "2026-12-22T10:37:55.647998+00:00",
     "edition_date": "22 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "normalised_url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-23T10:39:40.381464+00:00",
+    "edition_date": "23 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-21-2026:~:text=We%E2%80%99ve%20launched%20thinking%20titles%20in%20beta%20on%20Claude%204%20and%20later%20models.%20These%20short%20status%20lines%20show%20y",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "We’ve launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claud",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:c23c7b8015ad31188b3c",
+    "send_date": "2026-12-23T10:39:40.381464+00:00",
+    "edition_date": "23 December 2026"
+  },
+  {
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "normalised_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "title": "Bringing real-time security oversight to AI agents",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-23T10:39:40.381464+00:00",
+    "edition_date": "23 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026:~:text=Claude%20Enterprise%20cost%20and%20usage%20reports%20can%20now%20have%20null%20in%20model%2C%20product%2C%20and%20context_window.%20Th",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data f",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:c8e8b3ead013c1504cd3",
+    "send_date": "2026-12-23T10:39:40.381464+00:00",
+    "edition_date": "23 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "normalised_url": "https://openai.com/index/openai-safety-cases-update",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-23T10:39:40.381464+00:00",
+    "edition_date": "23 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026:~:text=The%20Claude%20Tag%20API%20can%20now%20manage%20a%20Claude%20Tag%20Bundle%E2%80%99s%20service%20credentials%20and%20allowed%20or%20blocked%20d",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoint",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:ef52d4b44cd9f2d5b69c",
+    "send_date": "2026-12-23T10:39:40.381464+00:00",
+    "edition_date": "23 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "normalised_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-23T10:39:40.381464+00:00",
+    "edition_date": "23 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026:~:text=We%E2%80%99ve%20launched%20Resumable%20Messages%20in%20beta%20with%20the%20resumption%2D2026%2D10%2D08%20beta%20header.%20A%20response%20tha",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_token",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:2154e2575c8e5a667cfa",
+    "send_date": "2026-12-23T10:39:40.381464+00:00",
+    "edition_date": "23 December 2026"
   }
 ]
