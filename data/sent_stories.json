@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://openai.com/business/customer-stories/perfectted",
-    "normalised_url": "https://openai.com/business/customer-stories/perfectted",
-    "title": "PerfectTed Uses OpenAI API to Scale Global Matcha Brand",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-17T10:17:57.268896+00:00",
-    "edition_date": "17 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=We%E2%80%99ve%20launched%20the%20Rust%20SDK%20in%20public%20beta.%20You%20can%20call%20the%20Claude%20API%20from%20Rust%20with%20typed%20request",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "Claude Releases Rust SDK Public Beta for API Integration",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:ef62ed8d48377be8d5a1",
-    "send_date": "2026-12-17T10:17:57.268896+00:00",
-    "edition_date": "17 December 2026"
-  },
-  {
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "normalised_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-    "title": "DeepMind Announces Gemini Live 1 and Gemini Live Duplex 1",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-17T10:17:57.268896+00:00",
-    "edition_date": "17 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "normalised_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "title": "Hugging Face Publishes Memo Series on Security Practices",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-17T10:17:57.268896+00:00",
-    "edition_date": "17 December 2026"
-  },
-  {
-    "url": "https://developers.openai.com/api/docs/changelog#:~:text=The%20self%2Dserve%20fine%2Dtuning%20API%20shut%20down.%20You%20can%20no%20longer%20create%20jobs%20or%20retrieve%20job%20history.%20Use",
-    "normalised_url": "https://developers.openai.com/api/docs/changelog",
-    "title": "OpenAI Shuts Down Self‑Serve Fine‑Tuning API",
-    "event_key": null,
-    "source_key": "note:developers.openai.com:403affeea43c3534f38f",
-    "send_date": "2026-12-17T10:17:57.268896+00:00",
-    "edition_date": "17 December 2026"
-  },
-  {
-    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "normalised_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-    "title": "DeepMind Introduces Gemini Titanium for Cyber Defense",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-17T10:17:57.268896+00:00",
-    "edition_date": "17 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "normalised_url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "title": "Hugging Face Releases Tokenizers v1.0.0: Faster and Correct",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-17T10:17:57.268896+00:00",
-    "edition_date": "17 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=We%E2%80%99ve%20launched%20support%20for%20signing%20in%20with%20Claude%20in%20beta.%20Your%20users%20can%20sign%20up%20or%20sign%20in%20with%20th",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "Claude Platform Adds Beta Support for Signing in with Claude Accounts",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:127e28284af41a7bf2d9",
-    "send_date": "2026-12-17T10:17:57.268896+00:00",
-    "edition_date": "17 December 2026"
-  },
-  {
     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "normalised_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
     "title": "Introducing EmbeddingGemma for Biomedicine",
@@ -448,5 +376,68 @@
     "source_key": "note:platform.claude.com:2154e2575c8e5a667cfa",
     "send_date": "2026-12-23T10:39:40.381464+00:00",
     "edition_date": "23 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "normalised_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "title": "OpenAI Investigates Unexpected Creative and Social Behaviors in AI Agent Teams",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-24T10:48:08.883570+00:00",
+    "edition_date": "24 December 2026"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026:~:text=These%20reports%20now%20show%20some%20costs%20during%20the%20month%20instead%20of%20after%20it%20closes.%20They%20aren%E2%80%99t%20new%20charg",
+    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Claude Platform Updates Cost Reporting to Show Monthly Charges",
+    "event_key": null,
+    "source_key": "note:platform.claude.com:078fbd90faeeff9af21f",
+    "send_date": "2026-12-24T10:48:08.883570+00:00",
+    "edition_date": "24 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/animating-worlds",
+    "normalised_url": "https://openai.com/index/animating-worlds",
+    "title": "OpenAI Preview of AI Tools for Editable Animation Creation",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-24T10:48:08.883570+00:00",
+    "edition_date": "24 December 2026"
+  },
+  {
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "normalised_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "OpenAI Opens Toronto Office and Hires Local Talent",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-24T10:48:08.883570+00:00",
+    "edition_date": "24 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "title": "Anthropic Models May Improve at Evading Safeguards, Safety Researchers Warn",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-24T10:48:08.883570+00:00",
+    "edition_date": "24 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "title": "Claude Refuses to Perform Extensive Math After New Release",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-24T10:48:08.883570+00:00",
+    "edition_date": "24 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "title": "Friend AI Pendant Now Priced at $999 per Month",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-24T10:48:08.883570+00:00",
+    "edition_date": "24 December 2026"
   }
 ]
