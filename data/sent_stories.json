@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "normalised_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-18T09:56:47.947657+00:00",
-    "edition_date": "18 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026:~:text=Approved%20companies%20can%20now%20offer%20Enterprise%20Frontier%20Safeguards%20%28EFS%29%20to%20their%20own%20eligible%20customer",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is i",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:8e20e27278eafdf5a80d",
-    "send_date": "2026-12-18T09:56:47.947657+00:00",
-    "edition_date": "18 December 2026"
-  },
-  {
-    "url": "https://openai.com/index/global-post-election-report",
-    "normalised_url": "https://openai.com/index/global-post-election-report",
-    "title": "Global post-election report",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-18T09:56:47.947657+00:00",
-    "edition_date": "18 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "normalised_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-18T09:56:47.947657+00:00",
-    "edition_date": "18 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=OpenTelemetry%20export%20is%20out%20of%20beta%2C%20and%20the%20telemetry%20destinations%20API%20no%20longer%20requires%20the%20telem",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-20",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:3c8279200c155a46f8ca",
-    "send_date": "2026-12-18T09:56:47.947657+00:00",
-    "edition_date": "18 December 2026"
-  },
-  {
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "normalised_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-18T09:56:47.947657+00:00",
-    "edition_date": "18 December 2026"
-  },
-  {
-    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "normalised_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-18T09:56:47.947657+00:00",
-    "edition_date": "18 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026:~:text=In%20the%20Compliance%20API%20Activity%20Feed%2C%20platform_telemetry_destination_created%20and%20platform_telemetry_d",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated a",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:81b1c14f53622a1b2fa5",
-    "send_date": "2026-12-18T09:56:47.947657+00:00",
-    "edition_date": "18 December 2026"
-  },
-  {
     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
     "title": "Google AI releases 2026 year‑in‑review post highlighting research breakthroughs",
@@ -439,5 +367,23 @@
     "source_key": null,
     "send_date": "2026-12-24T10:48:08.883570+00:00",
     "edition_date": "24 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-25T10:57:01.895183+00:00",
+    "edition_date": "25 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-25T10:57:01.895183+00:00",
+    "edition_date": "25 December 2026"
   }
 ]
