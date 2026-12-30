@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "normalised_url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-23T10:39:40.381464+00:00",
-    "edition_date": "23 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-21-2026:~:text=We%E2%80%99ve%20launched%20thinking%20titles%20in%20beta%20on%20Claude%204%20and%20later%20models.%20These%20short%20status%20lines%20show%20y",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "We’ve launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claud",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:c23c7b8015ad31188b3c",
-    "send_date": "2026-12-23T10:39:40.381464+00:00",
-    "edition_date": "23 December 2026"
-  },
-  {
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "normalised_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-    "title": "Bringing real-time security oversight to AI agents",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-23T10:39:40.381464+00:00",
-    "edition_date": "23 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026:~:text=Claude%20Enterprise%20cost%20and%20usage%20reports%20can%20now%20have%20null%20in%20model%2C%20product%2C%20and%20context_window.%20Th",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data f",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:c8e8b3ead013c1504cd3",
-    "send_date": "2026-12-23T10:39:40.381464+00:00",
-    "edition_date": "23 December 2026"
-  },
-  {
-    "url": "https://openai.com/index/openai-safety-cases-update",
-    "normalised_url": "https://openai.com/index/openai-safety-cases-update",
-    "title": "An update on OpenAI’s approach to safety cases",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-23T10:39:40.381464+00:00",
-    "edition_date": "23 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026:~:text=The%20Claude%20Tag%20API%20can%20now%20manage%20a%20Claude%20Tag%20Bundle%E2%80%99s%20service%20credentials%20and%20allowed%20or%20blocked%20d",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoint",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:ef52d4b44cd9f2d5b69c",
-    "send_date": "2026-12-23T10:39:40.381464+00:00",
-    "edition_date": "23 December 2026"
-  },
-  {
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "normalised_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-23T10:39:40.381464+00:00",
-    "edition_date": "23 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026:~:text=We%E2%80%99ve%20launched%20Resumable%20Messages%20in%20beta%20with%20the%20resumption%2D2026%2D10%2D08%20beta%20header.%20A%20response%20tha",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_token",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:2154e2575c8e5a667cfa",
-    "send_date": "2026-12-23T10:39:40.381464+00:00",
-    "edition_date": "23 December 2026"
-  },
-  {
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "normalised_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "title": "OpenAI Investigates Unexpected Creative and Social Behaviors in AI Agent Teams",
@@ -214,5 +142,59 @@
     "source_key": null,
     "send_date": "2026-12-29T11:28:36.587976+00:00",
     "edition_date": "29 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+    "title": "Google AI News Recaps 60 Major Announcements of 2026",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-30T11:05:04.706826+00:00",
+    "edition_date": "30 December 2026"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "normalised_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+    "title": "Google AI News Highlights December 2026 AI Updates",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-30T11:05:04.706826+00:00",
+    "edition_date": "30 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "normalised_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "title": "Google Removes Pixel 10 and 11 Camera Coach Feature",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-30T11:05:04.706826+00:00",
+    "edition_date": "30 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "title": "Meta AI Chief Predicts Post‑AI Society Where Humans Don’t Work",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-30T11:05:04.706826+00:00",
+    "edition_date": "30 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "normalised_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "title": "PlayStation May Have Used Personal Data to Train AI Systems",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-30T11:05:04.706826+00:00",
+    "edition_date": "30 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "title": "Claude Releases Integrated Office Suite for AI‑Assisted Document Creation",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-30T11:05:04.706826+00:00",
+    "edition_date": "30 December 2026"
   }
 ]
