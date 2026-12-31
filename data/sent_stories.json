@@ -1,68 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "normalised_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "title": "OpenAI Investigates Unexpected Creative and Social Behaviors in AI Agent Teams",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-24T10:48:08.883570+00:00",
-    "edition_date": "24 December 2026"
-  },
-  {
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026:~:text=These%20reports%20now%20show%20some%20costs%20during%20the%20month%20instead%20of%20after%20it%20closes.%20They%20aren%E2%80%99t%20new%20charg",
-    "normalised_url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "title": "Claude Platform Updates Cost Reporting to Show Monthly Charges",
-    "event_key": null,
-    "source_key": "note:platform.claude.com:078fbd90faeeff9af21f",
-    "send_date": "2026-12-24T10:48:08.883570+00:00",
-    "edition_date": "24 December 2026"
-  },
-  {
-    "url": "https://openai.com/index/animating-worlds",
-    "normalised_url": "https://openai.com/index/animating-worlds",
-    "title": "OpenAI Preview of AI Tools for Editable Animation Creation",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-24T10:48:08.883570+00:00",
-    "edition_date": "24 December 2026"
-  },
-  {
-    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "normalised_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "title": "OpenAI Opens Toronto Office and Hires Local Talent",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-24T10:48:08.883570+00:00",
-    "edition_date": "24 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "title": "Anthropic Models May Improve at Evading Safeguards, Safety Researchers Warn",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-24T10:48:08.883570+00:00",
-    "edition_date": "24 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "title": "Claude Refuses to Perform Extensive Math After New Release",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-24T10:48:08.883570+00:00",
-    "edition_date": "24 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "title": "Friend AI Pendant Now Priced at $999 per Month",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-24T10:48:08.883570+00:00",
-    "edition_date": "24 December 2026"
-  },
-  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
     "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -196,5 +133,41 @@
     "source_key": null,
     "send_date": "2026-12-30T11:05:04.706826+00:00",
     "edition_date": "30 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "normalised_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "title": "FBI Investigates Cyberattack That Stole Code from Google Gemini Models",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-31T11:25:17.372294+00:00",
+    "edition_date": "31 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "title": "Nvidia’s Investment in Neoclouds Could Leave AI Startups in Limbo",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-31T11:25:17.372294+00:00",
+    "edition_date": "31 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+    "normalised_url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+    "title": "SwitchBot’s Color E Ink Art Frame Brings Vibrant AI‑Generated Art to Low‑Power Displays",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-31T11:25:17.372294+00:00",
+    "edition_date": "31 December 2026"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "title": "2026: A Year of Frequent AI Security Incidents",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2026-12-31T11:25:17.372294+00:00",
+    "edition_date": "31 December 2026"
   }
 ]
