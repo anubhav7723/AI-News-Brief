@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-25T10:57:01.895183+00:00",
-    "edition_date": "25 December 2026"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "event_key": null,
-    "source_key": null,
-    "send_date": "2026-12-25T10:57:01.895183+00:00",
-    "edition_date": "25 December 2026"
-  },
-  {
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "normalised_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
     "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -169,5 +151,14 @@
     "source_key": null,
     "send_date": "2026-12-31T11:25:17.372294+00:00",
     "edition_date": "31 December 2026"
+  },
+  {
+    "url": "https://spacexsi.com/news/grok-5",
+    "normalised_url": "https://spacexsi.com/news/grok-5",
+    "title": "Introducing Grok 5",
+    "event_key": "model:grok-5:announced",
+    "source_key": null,
+    "send_date": "2027-01-01T11:38:20.705299+00:00",
+    "edition_date": "1 January 2027"
   }
 ]
