@@ -160,5 +160,14 @@
     "source_key": null,
     "send_date": "2027-01-01T11:38:20.705299+00:00",
     "edition_date": "1 January 2027"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "normalised_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "title": "Anthropic admits it unintentionally sent Claude chat and location data to third‑party fraud‑prevention platform Sift",
+    "event_key": null,
+    "source_key": null,
+    "send_date": "2027-01-02T10:41:53.178013+00:00",
+    "edition_date": "2 January 2027"
   }
 ]
